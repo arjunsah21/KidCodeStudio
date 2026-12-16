@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A103C"/>
+      <stop offset="50%" stop-color="#2B1B54"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+
+    <!-- Cyan Bracket Gradient -->
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <!-- Pink Bracket Gradient -->
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+
+    <!-- Rocket Body Gradient -->
+    <linearGradient id="rocketBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+
+    <!-- Gold Sparkle Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <!-- Flame Gradient -->
+    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="50%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="115" fill="url(#bgGrad)"/>
+
+  <!-- Background Star Sparkles -->
+  <circle cx="90" cy="110" r="4" fill="#38BDF8" opacity="0.6"/>
+  <circle cx="420" cy="100" r="5" fill="#F472B6" opacity="0.7"/>
+  <circle cx="430" cy="400" r="4" fill="#FDE047" opacity="0.6"/>
+  <circle cx="100" cy="420" r="6" fill="#38BDF8" opacity="0.5"/>
+
+  <!-- Star Sparkle Top Right -->
+  <path d="M 400 160 Q 400 175 415 175 Q 400 175 400 190 Q 400 175 385 175 Q 400 175 400 160 Z" fill="url(#goldGrad)"/>
+  <!-- Star Sparkle Left -->
+  <path d="M 110 280 Q 110 290 120 290 Q 110 290 110 300 Q 110 290 100 290 Q 110 290 110 280 Z" fill="url(#goldGrad)"/>
+
+  <!-- Left Code Bracket < -->
+  <path d="M 165 175 L 95 256 L 165 337" fill="none" stroke="url(#cyanGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Code Bracket > -->
+  <path d="M 347 175 L 417 256 L 347 337" fill="none" stroke="url(#pinkGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Outer Flame under Rocket -->
+  <path d="M 236 345 C 236 410, 256 425, 256 425 C 256 425, 276 410, 276 345 Z" fill="url(#flameGrad)"/>
+  <!-- Inner Core Flame -->
+  <path d="M 244 345 C 244 385, 256 395, 256 395 C 256 395, 268 385, 268 345 Z" fill="#FDE047"/>
+
+  <!-- Rocket Left Fin -->
+  <path d="M 215 310 L 175 350 C 170 355 175 365 185 365 L 220 355 Z" fill="#E11D48"/>
+  <!-- Rocket Right Fin -->
+  <path d="M 297 310 L 337 350 C 342 355 337 365 327 365 L 292 355 Z" fill="#0284C7"/>
+
+  <!-- Rocket Body -->
+  <path d="M 256 120 C 295 180, 295 290, 292 345 L 220 345 C 217 290, 217 180, 256 120 Z" fill="url(#rocketBodyGrad)"/>
+
+  <!-- Rocket Nose Highlight -->
+  <path d="M 256 120 C 273 146, 283 175, 287 205 L 225 205 C 229 175, 239 146, 256 120 Z" fill="#38BDF8" opacity="0.2"/>
+
+  <!-- Rocket Window / Porthole -->
+  <circle cx="256" cy="235" r="32" fill="#1E1A4D" stroke="#38BDF8" stroke-width="8"/>
+
+  <!-- Code Slash inside Window -->
+  <path d="M 264 218 L 248 252" stroke="url(#goldGrad)" stroke-width="7" stroke-linecap="round"/>
+</svg>
